@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "name": "Álvaro C. Quijano-Angarita",
+    "roleTitle": "PhD candidate in Biostatistics",
+    "headline": "Statistician & data analyst",
+    "tagline": "Rigorous statistical inference from complex surveys and health data: clear metrics, reproducible pipelines, and decision-ready reporting.",
+    "location": "Chapel Hill, NC",
+    "email": "acquijanoa@unc.edu",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/acquijanoa",
+      "github": "https://github.com/acquijanoa"
+    },
+    "summary": "I work at the intersection of statistics, programming, and health research. From national statistical offices to pharma and multicenter cohorts, I build analyses that respect sampling design, handle missingness and longitudinal structure, and scale through documented code so teams can trust the numbers and act on them."
+  },
+  "focusAreas": [
+    {
+      "title": "Survey & complex designs",
+      "description": "Weighting, stratification, and variance estimation for large health surveys; methods that match how the data were collected."
+    },
+    {
+      "title": "Longitudinal & survival",
+      "description": "Time-to-event models, repeated measures, and sensitivity analyses for observational and study data."
+    },
+    {
+      "title": "Bayesian & spatial",
+      "description": "Hierarchical and spatial models when borrowing strength across regions or outcomes improves inference."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "degree": "PhD candidate in Biostatistics",
+      "detail": "Expected May 2027"
+    },
+    {
+      "institution": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "degree": "MSc in Biostatistics",
+      "detail": "2021–2023"
+    },
+    {
+      "institution": "Universidad Nacional de Colombia",
+      "location": "Bogotá, Colombia",
+      "degree": "BSc in Statistics",
+      "detail": "2015–2020"
+    }
+  ],
+  "skills": {
+    "languages": "Spanish (native), English (professional proficiency)",
+    "programming": ["R", "SAS", "Python", "Shiny", "SQL", "JavaScript (d3, Plotly)", "Git", "Stan"],
+    "analytics": [
+      "Generalized linear models",
+      "Survival analysis",
+      "Longitudinal & Bayesian analysis",
+      "Complex survey data",
+      "Data visualization",
+      "Statistical programming"
+    ]
+  },
+  "experience": [
+    {
+      "organization": "UNC Collaborative Studies Coordinating Center",
+      "location": "Chapel Hill, NC",
+      "title": "Graduate Research Assistant",
+      "period": "Oct 2021 – May 2022; Aug 2022 – present",
+      "summary": "Analytic support for multicenter Hispanic/Latino health cohort studies (HCHS/SOL). I productionize SAS workflows for tables, figures, and reports; author statistical analysis plans; run simulations that inform missing data and longitudinal methods in complex surveys; and enforce QC and documentation so results stay traceable across manuscripts and visits.",
+      "bullets": [
+        "Develop and maintain reproducible SAS scripts and macros for FLOR and SGM-SOL ancillary studies within HCHS/SOL, automating tables, figures, and reports for manuscripts.",
+        "Simulation work on missing-data imputation and longitudinal methods in complex survey designs (SAS, SUDAAN); contributed to the Visit 3 Analytical Guide for HCHS/SOL researchers.",
+        "Author statistical analysis plans to formalize analytical strategy and support reproducibility and validity in publications.",
+        "Quality control on derived and original variables; data dictionaries for HCHS/SOL Visit 3."
+      ]
+    },
+    {
+      "organization": "Eli Lilly and Company",
+      "location": "Indianapolis, IN",
+      "title": "Statistics, Data and Analytics, Master Intern",
+      "period": "May 2022 – Aug 2022",
+      "summary": "Built interactive R-based HTML widgets for oncology clinical trial exploration and prototyped JavaScript and R bridges so statisticians could ship richer, faster exploratory views inside existing reporting workflows.",
+      "bullets": [
+        "Built a beta version of interactive HTML widgets in an R package for clinical trial visualization (Oncology).",
+        "Prototyped JavaScript and R integration to improve interactivity and UX for clinical trial reporting."
+      ]
+    },
+    {
+      "organization": "Institute for Health Technology Assessment (IETS)",
+      "location": "Bogotá, Colombia",
+      "title": "Data Analyst",
+      "period": "Mar 2020 – Jun 2020; Aug 2020 – Feb 2021",
+      "summary": "Large-scale claims analytics (40M+ rows) in R and SQL to quantify gaps in national coverage; delivered a Shiny dashboard used with policymakers and scientific societies to inform coverage decisions.",
+      "bullets": [
+        "Analyzed 40M+ records with R and SQL on prescription patterns for technologies outside national coverage.",
+        "Delivered an R Shiny dashboard for the Colombian Association of Scientific Societies to inform coverage decisions."
+      ]
+    },
+    {
+      "organization": "Colombian National Statistics Office (DANE)",
+      "location": "Bogotá, Colombia",
+      "title": "Statistician",
+      "period": "Apr 2020 – Sep 2020",
+      "summary": "Small-area estimation for vital rates using Bayesian and nonparametric models in R; census and survey preprocessing in SAS to feed official demographic outputs.",
+      "bullets": [
+        "Bayesian and nonparametric models in R for small-area fertility and mortality estimates.",
+        "Bayesian R-cohorts method for demographic projections in small areas.",
+        "Census, vital statistics, and survey preprocessing in SAS."
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "title": "Teaching Assistant, BIOS 664: Introduction to Sample Survey Methods",
+      "period": "Spring 2026",
+      "bullets": [
+        "Weekly office hours supporting survey methods concepts, homework, and SAS programming."
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "title": "Teaching Assistant, BIOS 511: Statistical Computing & Research Data Management",
+      "period": "Fall 2024, Fall 2025",
+      "bullets": [
+        "Bi-weekly labs and office hours; guided students on statistical computing with SAS.",
+        "Graded 30+ assignments weekly with feedback on code efficiency, analysis, and reporting."
+      ]
+    },
+    {
+      "organization": "UNC Latine Graduate and Professional Student Association",
+      "location": "Chapel Hill, NC",
+      "title": "Co-President",
+      "period": "Aug 2024 – May 2025",
+      "bullets": [
+        "Secured $5,000+ in funding via Student Government and Graduate School applications.",
+        "Co-led a 10-member board; organization recognized among 800+ campus groups."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bayesian spatio-temporal modeling of glaucoma progression",
+      "context": "Course project · Duke BIOS 725 · Spring 2025",
+      "description": "Longitudinal visual field outcomes with spatial dependence on the visual field: Stan and R, ICAR priors, anatomically informed adjacency, and systematic model comparison.",
+      "tags": ["Stan", "R", "Spatial", "Bayesian"]
+    },
+    {
+      "name": "MRI-based staging for Alzheimer’s progression",
+      "context": "Course project · UNC BIOS 772 · Fall 2023",
+      "description": "Supervised learning on imaging-derived features: SVM and neural networks in PyTorch and scikit-learn, with careful validation framing for multi-class staging.",
+      "tags": ["Python", "PyTorch", "ML"]
+    }
+  ],
+  "research": {
+    "papers": [
+      {
+        "citation": "Quijano-Angarita, Á., Espinosa, O. [Submitted]. Examining the determinants of child mortality in Colombia: a discrete-time survival analysis using complex survey data."
+      },
+      {
+        "citation": "Poteat, T., Perreira, K. M., Sotres-Alvarez, D., & Quijano-Angarita, Á. [Manuscript in progress]. Cardiovascular disease among sexual and gender minorities in the Hispanic Community Health Study/Study of Latinos."
+      }
+    ],
+    "chapters": [
+      {
+        "citation": "Quijano-Angarita, Á., & Urdinola, P. (2023). Inequidades e incumplimiento de la meta de reducción de la mortalidad en la infancia departamental en Colombia, 1985–2019. In Transformando Colombia (pp. 232–247). Editorial UN."
+      }
+    ],
+    "presentations": [
+      {
+        "citation": "Quijano-Angarita, Á. (2023). Subnational estimation of under-five mortality in Colombia using a spatio-temporal Bayesian model from complex survey data. Small Area Estimation 2023–2024 Conference on Survey and Data Science, Lima, Peru."
+      }
+    ]
+  },
+  "awards": [
+    {
+      "name": "Graduate Student Organization of the Year",
+      "issuer": "University of North Carolina at Chapel Hill",
+      "period": "2024–2025"
+    },
+    {
+      "name": "Graduate Tuition Incentive Scholarship (GTIS)",
+      "issuer": "University of North Carolina at Chapel Hill",
+      "period": "2021–2023"
+    },
+    {
+      "name": "Fulbright Scholarship",
+      "issuer": "Fulbright Colombia",
+      "period": "2021–2023"
+    },
+    {
+      "name": "Fulbright Pitch Competition, first place",
+      "issuer": "Fulbright Biomedical Innovations and Startup Workshop",
+      "period": "2022"
+    },
+    {
+      "name": "Best Undergraduate Thesis Award",
+      "issuer": "Universidad Nacional de Colombia",
+      "period": "2020"
+    }
+  ]
+}

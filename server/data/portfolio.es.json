@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "name": "Álvaro C. Quijano-Angarita",
+    "roleTitle": "Doctorando en bioestadística",
+    "headline": "Estadístico y analista de datos",
+    "tagline": "Inferencia estadística rigurosa a partir de encuestas complejas y datos de salud: métricas claras, flujos reproducibles e informes listos para decidir.",
+    "location": "Chapel Hill, NC",
+    "email": "acquijanoa@unc.edu",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/acquijanoa",
+      "github": "https://github.com/acquijanoa"
+    },
+    "summary": "Trabajo en la intersección de estadística, programación e investigación en salud. Desde oficinas estadísticas nacionales hasta la industria farmacéutica y cohortes multicéntricas, construyo análisis que respetan el diseño muestral, tratan la ausencia de datos y la estructura longitudinal, y escalan mediante código documentado para que los equipos confíen en los números y actúen en consecuencia."
+  },
+  "focusAreas": [
+    {
+      "title": "Encuestas y diseños complejos",
+      "description": "Factorización, estratificación y estimación de varianza para grandes encuestas de salud; métodos alineados con cómo se recogieron los datos."
+    },
+    {
+      "title": "Longitudinal y supervivencia",
+      "description": "Modelos de tiempo hasta el evento, medidas repetidas y análisis de sensibilidad para datos observacionales y de estudio."
+    },
+    {
+      "title": "Bayesiano y espacial",
+      "description": "Modelos jerárquicos y espaciales cuando compartir información entre regiones o resultados mejora la inferencia."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "degree": "Doctorado en bioestadística (en curso)",
+      "detail": "Previsto mayo 2027"
+    },
+    {
+      "institution": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "degree": "Máster en bioestadística",
+      "detail": "2021–2023"
+    },
+    {
+      "institution": "Universidad Nacional de Colombia",
+      "location": "Bogotá, Colombia",
+      "degree": "Pregrado en estadística",
+      "detail": "2015–2020"
+    }
+  ],
+  "skills": {
+    "languages": "Español (nativo), inglés (nivel profesional)",
+    "programming": ["R", "SAS", "Python", "Shiny", "SQL", "JavaScript (d3, Plotly)", "Git", "Stan"],
+    "analytics": [
+      "Modelos lineales generalizados",
+      "Análisis de supervivencia",
+      "Análisis longitudinal y bayesiano",
+      "Datos de encuestas complejas",
+      "Visualización de datos",
+      "Programación estadística"
+    ]
+  },
+  "experience": [
+    {
+      "organization": "UNC Collaborative Studies Coordinating Center",
+      "location": "Chapel Hill, NC",
+      "title": "Asistente de investigación de posgrado",
+      "period": "Oct 2021 – may 2022; ago 2022 – presente",
+      "summary": "Apoyo analítico para estudios de cohorte hispana/latina multicéntricos (HCHS/SOL). Industrializo flujos en SAS para tablas, figuras e informes; redacto planes de análisis estadístico; ejecuto simulaciones que orientan métodos de datos faltantes y longitudinales en encuestas complejas; y aplico control de calidad y documentación para que los resultados sean trazables en manuscritos y visitas.",
+      "bullets": [
+        "Desarrollo y mantenimiento de scripts y macros reproducibles en SAS para estudios auxiliares FLOR y SGM-SOL dentro de HCHS/SOL, automatizando tablas, figuras e informes para publicaciones.",
+        "Simulaciones sobre imputación de datos faltantes y métodos longitudinales en diseños de encuesta compleja (SAS, SUDAAN); contribución a la Guía analítica de la Visita 3 para investigadores de HCHS/SOL.",
+        "Redacción de planes de análisis estadístico para formalizar la estrategia analítica y apoyar reproducibilidad y validez en publicaciones.",
+        "Control de calidad sobre variables derivadas y originales; diccionarios de datos para la Visita 3 de HCHS/SOL."
+      ]
+    },
+    {
+      "organization": "Eli Lilly and Company",
+      "location": "Indianapolis, IN",
+      "title": "Práctica profesional, Statistics, Data and Analytics (Master Intern)",
+      "period": "May 2022 – ago 2022",
+      "summary": "Construí widgets HTML interactivos en R para explorar ensayos clínicos en oncología y prototipé puentes entre JavaScript y R para que los estadísticos ofrecieran vistas exploratorias más ricas y rápidas dentro de los flujos de informes existentes.",
+      "bullets": [
+        "Versión beta de widgets HTML interactivos en un paquete de R para visualización de ensayos clínicos (oncología).",
+        "Prototipo de integración JavaScript y R para mejorar interactividad y experiencia de usuario en informes de ensayos clínicos."
+      ]
+    },
+    {
+      "organization": "Instituto de Evaluación Tecnológica en Salud (IETS)",
+      "location": "Bogotá, Colombia",
+      "title": "Analista de datos",
+      "period": "Mar 2020 – jun 2020; ago 2020 – feb 2021",
+      "summary": "Analítica a gran escala sobre reclamaciones (más de 40 millones de filas) en R y SQL para cuantificar brechas de cobertura nacional; entregué un tablero Shiny usado con tomadores de decisión y sociedades científicas para informar decisiones de cobertura.",
+      "bullets": [
+        "Análisis de más de 40 millones de registros con R y SQL sobre patrones de prescripción de tecnologías fuera de la cobertura nacional.",
+        "Tablero en R Shiny para la Asociación Colombiana de Sociedades Científicas para informar decisiones de cobertura."
+      ]
+    },
+    {
+      "organization": "Departamento Administrativo Nacional de Estadística (DANE)",
+      "location": "Bogotá, Colombia",
+      "title": "Estadístico",
+      "period": "Abr 2020 – sep 2020",
+      "summary": "Estimación en áreas pequeñas para tasas vitales con modelos bayesianos y no paramétricos en R; preprocesamiento de censo y encuestas en SAS para alimentar salidas demográficas oficiales.",
+      "bullets": [
+        "Modelos bayesianos y no paramétricos en R para estimaciones de fecundidad y mortalidad en áreas pequeños.",
+        "Método bayesiano de cohortes en R para proyecciones demográficas en áreas pequeños.",
+        "Preprocesamiento de censo, estadísticas vitales y encuestas en SAS."
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "title": "Asistente de docencia, BIOS 664: Introducción a métodos de muestreo en encuestas",
+      "period": "Primavera 2026",
+      "bullets": [
+        "Horas de consulta semanales sobre conceptos de métodos de encuestas, tareas y programación en SAS."
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "title": "Asistente de docencia, BIOS 511: Computación estadística y gestión de datos de investigación",
+      "period": "Otoño 2024, otoño 2025",
+      "bullets": [
+        "Laboratorios quincenales y horas de consulta; acompañamiento en computación estadística con SAS.",
+        "Calificación de más de 30 tareas semanales con retroalimentación sobre eficiencia del código, análisis e informes."
+      ]
+    },
+    {
+      "organization": "UNC Latine Graduate and Professional Student Association",
+      "location": "Chapel Hill, NC",
+      "title": "Copresidente",
+      "period": "Ago 2024 – may 2025",
+      "bullets": [
+        "Más de 5.000 USD en financiación mediante solicitudes al gobierno estudiantil y a la escuela de posgrado.",
+        "Codirección de una junta de 10 personas; la organización fue reconocida entre más de 800 grupos en el campus."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Modelado bayesiano espacio-temporal de la progresión del glaucoma",
+      "context": "Proyecto de curso · Duke BIOS 725 · Primavera 2025",
+      "description": "Resultados longitudinales del campo visual con dependencia espacial: Stan y R, priores ICAR, adyacencia anatómicamente informada y comparación sistemática de modelos.",
+      "tags": ["Stan", "R", "Espacial", "Bayesiano"]
+    },
+    {
+      "name": "Estadificación basada en RM para la progresión del Alzheimer",
+      "context": "Proyecto de curso · UNC BIOS 772 · Otoño 2023",
+      "description": "Aprendizaje supervisado sobre variables derivadas de imagen: SVM y redes neuronales en PyTorch y scikit-learn, con un encuadre de validación cuidadoso para estadificación multiclase.",
+      "tags": ["Python", "PyTorch", "ML"]
+    }
+  ],
+  "research": {
+    "papers": [
+      {
+        "citation": "Quijano-Angarita, Á., Espinosa, O. [Enviado]. Examining the determinants of child mortality in Colombia: a discrete-time survival analysis using complex survey data."
+      },
+      {
+        "citation": "Poteat, T., Perreira, K. M., Sotres-Alvarez, D., & Quijano-Angarita, Á. [Manuscrito en preparación]. Cardiovascular disease among sexual and gender minorities in the Hispanic Community Health Study/Study of Latinos."
+      }
+    ],
+    "chapters": [
+      {
+        "citation": "Quijano-Angarita, Á., & Urdinola, P. (2023). Inequidades e incumplimiento de la meta de reducción de la mortalidad en la infancia departamental en Colombia, 1985–2019. En Transformando Colombia (pp. 232–247). Editorial UN."
+      }
+    ],
+    "presentations": [
+      {
+        "citation": "Quijano-Angarita, Á. (2023). Subnational estimation of under-five mortality in Colombia using a spatio-temporal Bayesian model from complex survey data. Small Area Estimation 2023–2024 Conference on Survey and Data Science, Lima, Peru."
+      }
+    ]
+  },
+  "awards": [
+    {
+      "name": "Organización estudiantil de posgrado del año",
+      "issuer": "University of North Carolina at Chapel Hill",
+      "period": "2024–2025"
+    },
+    {
+      "name": "Beca de incentivo a la matrícula de posgrado (GTIS)",
+      "issuer": "University of North Carolina at Chapel Hill",
+      "period": "2021–2023"
+    },
+    {
+      "name": "Beca Fulbright",
+      "issuer": "Fulbright Colombia",
+      "period": "2021–2023"
+    },
+    {
+      "name": "Concurso de pitches Fulbright, primer lugar",
+      "issuer": "Fulbright Biomedical Innovations and Startup Workshop",
+      "period": "2022"
+    },
+    {
+      "name": "Premio a la mejor tesis de pregrado",
+      "issuer": "Universidad Nacional de Colombia",
+      "period": "2020"
+    }
+  ]
+}
